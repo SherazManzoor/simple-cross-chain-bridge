@@ -6,7 +6,7 @@ import "@openzeppelin/contracts/access/Ownable.sol";
 
 /**
  * @title Basic Cross-Chain Token Bridge (One-Way)
- * @notice Lock tokens on one chain and emit events for off-chain relay to another chain
+ * @notice Lock tokens on one chain and emit events for off-chain relay to another chainghfhgf
  */
 contract TokenBridge is Ownable {
     IERC20 public token;
